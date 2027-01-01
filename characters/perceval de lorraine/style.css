@@ -143,12 +143,58 @@ a:hover {
   font-size: 90%;
 }
 
-/* Responsive Adjustment */
+/* Mobile Responsive Layout */
 @media (max-width: 650px) {
+
+  /* General page */
+  body {
+    padding: 12px;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+
+  /* Article title */
+  h1.article-title {
+    font-size: 1.5em;
+  }
+
+  /* Infobox */
   .infobox {
     float: none;
+    clear: both;
     width: 100%;
-    margin: 0 0 1em 0;
+    max-width: 100%;
+    margin: 1em 0;
     box-sizing: border-box;
+  }
+
+  .infobox .infobox-image img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  /* Table of Contents */
+  .toc {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    padding: 10px 15px;
+    margin: 1em 0;
+  }
+
+  /* Make TOC one column on phones */
+  .toc > ul {
+    column-count: 1;
+    column-gap: 0;
+  }
+
+  .toc li {
+    overflow-wrap: break-word;
+  }
+
+  /* Article headings */
+  h2 {
+    font-size: 1.35em;
   }
 }
