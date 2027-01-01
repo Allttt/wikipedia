@@ -102,10 +102,12 @@ a:hover {
 /* Table of Contents */
 .toc {
   display: inline-block;
+  width: calc(100% - 300px);
+  box-sizing: border-box;
   border: 1px solid #a2a9b1;
   background-color: #f8f9fa;
-  padding: 10px 16px;
-  font-size: 92%;
+  padding: 8px 20px;
+  font-size: 100%;
   margin: 1em 0;
 }
 
@@ -115,14 +117,25 @@ a:hover {
   margin-bottom: 6px;
 }
 
-.toc ul {
+.toc > ul {
+  column-count: 2;
+  column-gap: 40px;
   list-style: none;
   padding-left: 0;
   margin: 0;
 }
 
+.toc > ul > li {
+  break-inside: avoid;
+  margin-bottom: 3px;
+}
 .toc li {
   margin: 3px 0;
+}
+
+.toc ul ul {
+  list-style: none;
+  padding-left: 20px;
 }
 
 /* References */
