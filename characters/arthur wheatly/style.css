@@ -1,0 +1,141 @@
+
+/* General Page Styling */
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI",
+    Roboto, Lato, Helvetica, Arial, sans-serif;
+  line-height: 1.6;
+  color: #202122;
+  background-color: #ffffff;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Header & Typography */
+h1.article-title {
+  font-family: "Linux Libertine", "Georgia", "Times", serif;
+  font-size: 1.8em;
+  font-weight: normal;
+  border-bottom: 1px solid #a2a9b1;
+  margin-bottom: 0.25em;
+  padding-bottom: 0.1em;
+}
+
+.tagline {
+  font-size: 0.85em;
+  color: #54595d;
+  margin-bottom: 1.2em;
+}
+
+h2 {
+  font-family: "Linux Libertine", "Georgia", "Times", serif;
+  font-size: 1.5em;
+  font-weight: normal;
+  border-bottom: 1px solid #a2a9b1;
+  margin-top: 1.2em;
+  margin-bottom: 0.5em;
+}
+
+/* Links */
+a {
+  color: #3366cc;
+  text-decoration: none;
+}
+
+a.hidden {
+  color:#000000;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Right-Floating Infobox */
+.infobox {
+  float: right;
+  clear: right;
+  width: 270px;
+  margin: 0 0 1em 1.5em;
+  padding: 0.4em;
+  border: 1px solid #a2a9b1;
+  background-color: #f8f9fa;
+  font-size: 88%;
+  line-height: 1.5em;
+}
+
+.infobox th.infobox-title {
+  background-color: #eaecf0;
+  font-size: 120%;
+  padding: 0.4em;
+  text-align: center;
+}
+
+.infobox .infobox-image {
+  text-align: center;
+  padding: 0.5em 0;
+}
+
+.infobox .infobox-image img {
+  max-width: 220px;
+  height: auto;
+  border: 1px solid #c8ccd1;
+}
+
+.infobox-caption {
+  font-size: 90%;
+  color: #54595d;
+  margin-top: 4px;
+}
+
+.infobox th[scope="row"] {
+  text-align: left;
+  vertical-align: top;
+  padding: 0.3em 0.5em 0.3em 0.2em;
+  width: 35%;
+}
+
+.infobox td {
+  vertical-align: top;
+  padding: 0.3em 0.2em;
+}
+
+/* Table of Contents */
+.toc {
+  display: inline-block;
+  border: 1px solid #a2a9b1;
+  background-color: #f8f9fa;
+  padding: 10px 16px;
+  font-size: 92%;
+  margin: 1em 0;
+}
+
+.toc-title {
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 6px;
+}
+
+.toc ul {
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+}
+
+.toc li {
+  margin: 3px 0;
+}
+
+/* References */
+.references {
+  font-size: 90%;
+}
+
+/* Responsive Adjustment */
+@media (max-width: 650px) {
+  .infobox {
+    float: none;
+    width: 100%;
+    margin: 0 0 1em 0;
+    box-sizing: border-box;
+  }
+}
