@@ -1,6 +1,6 @@
 const spreads = [
   {
-  left: {
+  left: { //during the american revolution?
     num: "i",
     date: "October 14, 1894",
     loc: "Portsmouth",

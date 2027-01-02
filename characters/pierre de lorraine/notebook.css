@@ -418,3 +418,120 @@ body {
   z-index: 100;
   pointer-events: none;
 }
+
+/* Mobile-Friendly Layout */
+@media (max-width: 768px) {
+  body {
+    overflow-y: auto;
+    justify-content: flex-start;
+    padding: 16px 12px 32px;
+  }
+
+  .toolbar {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    margin-bottom: 14px;
+    width: 100%;
+  }
+
+  .btn {
+    padding: 6px 10px;
+    font-size: 13px;
+    white-space: nowrap;
+  }
+
+  .page-indicator {
+    width: 100%;
+    order: 3;
+    font-size: 14px;
+    margin-top: 2px;
+  }
+
+  .notebook,
+  .notebook.is-closed {
+    width: 100%;
+    max-width: 420px;
+    height: auto;
+    min-height: 460px;
+    padding: 12px;
+    flex-direction: column;
+  }
+
+  .notebook.is-closed {
+    height: 500px;
+  }
+
+  /* Move side tabs into a horizontal bar above the pages */
+  .tabs {
+    position: static;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 6px;
+    margin-bottom: 10px;
+  }
+
+  .tab {
+    writing-mode: horizontal-tb;
+    border-left: 1px solid #9e845c;
+    border-radius: 4px;
+    padding: 5px 10px;
+    font-size: 12px;
+  }
+
+  .tab:hover,
+  .tab.active {
+    transform: translateY(-2px);
+  }
+
+  /* Hide the center ribbon on stacked mobile pages */
+  .ribbon {
+    display: none;
+  }
+
+  /* Stack left & right pages vertically so text doesn't overflow */
+  .spread {
+    flex-direction: column;
+    height: auto;
+  }
+
+  .page {
+    width: 100%;
+    height: auto;
+    min-height: 300px;
+    padding: 24px 20px 36px;
+  }
+
+  .page.left {
+    border-right: none;
+    border-bottom: 2px solid rgba(48, 28, 12, 0.35);
+    border-radius: 4px 4px 0 0;
+  }
+
+  .page.right {
+    border-radius: 0 0 4px 4px;
+  }
+
+  .handwriting {
+    font-size: 20px;
+    line-height: 27px;
+  }
+
+  /* Keep the coffee stain from poking out on narrow screens */
+  .coffee-stain {
+    width: 85px;
+    height: 85px;
+  }
+
+  /* Make cover title fit cleanly */
+  .cover-border {
+    width: calc(100% - 64px);
+    height: calc(100% - 60px);
+    margin-left: 20px;
+  }
+
+  .cover-border h1 {
+    font-size: 32px;
+  }
+}
