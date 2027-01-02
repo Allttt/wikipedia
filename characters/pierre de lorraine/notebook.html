@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Old Field Notebook</title>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=IM+Fell+English:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="notebook.css">
+</head>
+<body>
+
+  <div class="toolbar">
+    <button class="btn" id="coverBtn">Close Cover</button>
+    <button class="btn" id="prevBtn">← Previous</button>
+    <span class="page-indicator" id="pageIndicator">Pages 1–2 of 8</span>
+    <button class="btn" id="nextBtn">Next →</button>
+  </div>
+
+  <div class="scene">
+    <div class="notebook is-closed" id="notebook">
+      <!-- Simple Brown Cover -->
+      <div class="cover" id="cover" title="Click to open notebook">
+        <div class="cover-spine"></div>
+        <div class="cover-border">
+          <h1>Field Journal</h1>
+          <div class="cover-sub">No. IV • 1894</div>
+          <div class="cover-hint">Click to open</div>
+        </div>
+      </div>
+
+      <div class="ribbon"></div>
+
+      <div class="tabs" id="tabs">
+        <div class="tab active" data-spread="0">I. Cover</div>
+        <div class="tab" data-spread="1">II. Flora</div>
+        <div class="tab" data-spread="2">III. Stars</div>
+        <div class="tab" data-spread="3">IV. Maps</div>
+      </div>
+
+      <div class="spread">
+        <div class="page left" id="leftPage" title="Click to turn to previous spread"></div>
+        <div class="page right" id="rightPage" title="Click to turn to next spread"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="notebook.js"></script>
+</body>
+</html>

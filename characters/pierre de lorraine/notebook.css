@@ -1,0 +1,384 @@
+:root {
+  --desk: #231812;
+  --leather: #3a2318;
+  --paper: #efe4c8;
+  --paper-dark: #dcc9a0;
+  --ink: #2c1e16;
+  --ink-faded: #5e4838;
+  --tab-bg: #d9c298;
+  --gold: #c9a24b;
+}
+
+* {
+  box-sizing: border-box;
+  user-select: none;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: radial-gradient(circle at 50% 35%, #3d2a1e 0%, #1d130e 75%, #120b08 100%);
+  font-family: 'IM Fell English', Georgia, serif;
+  color: var(--ink);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  overflow: hidden;
+}
+
+/* Controls Bar */
+.toolbar {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 18px;
+  z-index: 20;
+  align-items: center;
+}
+
+.btn {
+  background: rgba(42, 26, 18, 0.9);
+  color: #e9d9b4;
+  border: 1px solid #7a5c38;
+  padding: 7px 14px;
+  border-radius: 4px;
+  font-family: 'IM Fell English', serif;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.2s;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.4);
+}
+
+.btn:hover:not(:disabled) {
+  background: #523424;
+  border-color: var(--gold);
+}
+
+.btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.page-indicator {
+  color: #d8c39b;
+  font-size: 15px;
+  letter-spacing: 0.5px;
+  min-width: 110px;
+  text-align: center;
+}
+
+/* Notebook Cover */
+.scene {
+  perspective: 2200px;
+  position: relative;
+}
+
+.notebook {
+  position: relative;
+  width: 820px;
+  max-width: 92vw;
+  height: 540px;
+  background: var(--leather);
+  border-radius: 10px 14px 14px 10px;
+  padding: 16px 20px;
+  box-shadow:
+    0 30px 60px rgba(0, 0, 0, 0.75),
+    inset 0 0 25px rgba(0, 0, 0, 0.6),
+    0 0 0 2px #1c100a;
+  display: flex;
+  transition: width 0.45s ease;
+}
+
+.notebook.is-closed {
+  width: 420px;
+}
+
+/* Bookmark Ribbon */
+.ribbon {
+  position: absolute;
+  top: -6px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 18px;
+  height: 575px;
+  background: linear-gradient(90deg, #6e1414, #a02525, #6e1414);
+  z-index: 15;
+  box-shadow: 2px 4px 10px rgba(0, 0, 0, 0.45);
+  pointer-events: none;
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 96%, 0 100%);
+}
+
+/* Index Tabs */
+.tabs {
+  position: absolute;
+  right: -34px;
+  top: 38px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  z-index: 5;
+  transition: opacity 0.25s ease;
+}
+
+.tab {
+  background: var(--tab-bg);
+  color: var(--ink);
+  border: 1px solid #9e845c;
+  border-left: none;
+  padding: 8px 10px 8px 12px;
+  border-radius: 0 6px 6px 0;
+  font-size: 12px;
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+  cursor: pointer;
+  box-shadow: 3px 3px 6px rgba(0, 0, 0, 0.4);
+  transition: transform 0.2s, background 0.2s;
+}
+
+.tab:hover {
+  transform: translateX(4px);
+  background: #e8d5b0;
+}
+
+.tab.active {
+  background: #f2e4c4;
+  font-weight: bold;
+  transform: translateX(6px);
+}
+
+/* Two-Page Spread */
+.spread {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  background: #bfa67a;
+  border-radius: 4px;
+  overflow: hidden;
+  box-shadow: inset 0 0 22px rgba(32, 18, 8, 0.55);
+}
+
+.page {
+  position: relative;
+  width: 50%;
+  height: 100%;
+  padding: 34px 36px 28px;
+  background-color: #dec79b;
+  background-image:
+    radial-gradient(circle at 18% 24%, rgba(122, 82, 38, 0.16) 0%, transparent 18%),
+    radial-gradient(circle at 82% 76%, rgba(110, 70, 30, 0.18) 0%, transparent 22%),
+    radial-gradient(circle at 68% 18%, rgba(130, 90, 42, 0.12) 0%, transparent 15%),
+    radial-gradient(circle at 28% 82%, rgba(98, 62, 26, 0.15) 0%, transparent 20%),
+    linear-gradient(
+      to bottom,
+      transparent 49.4%,
+      rgba(70, 44, 20, 0.12) 49.8%,
+      rgba(255, 244, 214, 0.18) 50.2%,
+      transparent 50.8%
+    ),
+    repeating-linear-gradient(
+      to bottom,
+      transparent 0px,
+      transparent 27px,
+      rgba(104, 72, 40, 0.22) 28px
+    ),
+    radial-gradient(ellipse at center, rgba(240, 224, 186, 0.45) 45%, rgba(138, 98, 52, 0.38) 100%),
+    linear-gradient(to right, #c7ac7c 0%, #e4cfa3 14%, #dec798 86%, #b69866 100%);
+  overflow: hidden;
+  cursor: pointer;
+  transition: opacity 0.35s ease, transform 0.35s ease;
+  filter: sepia(0.28) contrast(1.04);
+}
+
+.page::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.18'/%3E%3C/svg%3E");
+  opacity: 0.45;
+  pointer-events: none;
+  mix-blend-mode: multiply;
+}
+
+.page.left {
+  box-shadow:
+    inset -26px 0 36px -10px rgba(38, 20, 8, 0.58),
+    inset 14px 0 24px -10px rgba(72, 44, 18, 0.38);
+  border-right: 1px solid rgba(48, 28, 12, 0.4);
+}
+
+.page.right {
+  box-shadow:
+    inset 26px 0 36px -10px rgba(38, 20, 8, 0.58),
+    inset -14px 0 24px -10px rgba(72, 44, 18, 0.38);
+}
+
+.page.flipping {
+  opacity: 0;
+  transform: scaleX(0.96);
+}
+
+/* Coffee Stain */
+.coffee-stain {
+  position: absolute;
+  width: 115px;
+  height: 115px;
+  border-radius: 48% 52% 50% 50%;
+  border: 5px solid rgba(92, 54, 22, 0.16);
+  box-shadow:
+    inset 0 0 22px rgba(92, 54, 22, 0.14),
+    0 0 6px rgba(92, 54, 22, 0.08);
+  pointer-events: none;
+  filter: blur(0.4px);
+}
+
+/* Typography inside pages */
+.page-meta {
+  font-size: 12px;
+  color: var(--ink-faded);
+  font-style: italic;
+  margin-bottom: 10px;
+  border-bottom: 1px solid rgba(90, 62, 38, 0.25);
+  padding-bottom: 4px;
+  display: flex;
+  justify-content: space-between;
+  position: relative;
+}
+
+.page h2 {
+  margin: 4px 0 12px;
+  font-size: 23px;
+  font-weight: normal;
+  color: #2f1c11;
+  border-bottom: 1px dashed rgba(78, 50, 28, 0.42);
+  padding-bottom: 4px;
+  position: relative;
+}
+
+.handwriting {
+  font-family: 'Caveat', cursive;
+  font-size: 21px;
+  line-height: 28px;
+  color: #362216;
+  white-space: pre-line;
+  opacity: 0.9;
+  position: relative;
+}
+
+.quote {
+  margin-top: 14px;
+  padding-left: 12px;
+  border-left: 2px solid #8b1e1e;
+  font-style: italic;
+  font-size: 14px;
+  color: #4f3829;
+  position: relative;
+}
+
+.sketch-box {
+  margin-top: 14px;
+  text-align: center;
+  opacity: 0.88;
+  position: relative;
+}
+
+.sketch-box svg {
+  max-width: 185px;
+  height: auto;
+  filter: sepia(0.35);
+}
+
+.page-num {
+  position: absolute;
+  bottom: 12px;
+  font-size: 13px;
+  color: var(--ink-faded);
+}
+
+.page.left .page-num {
+  left: 24px;
+}
+
+.page.right .page-num {
+  right: 24px;
+}
+
+/* Simple Brown Cover */
+.cover {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, #5c3a24 0%, #442817 60%, #331d10 100%);
+  border-radius: 10px 14px 14px 10px;
+  z-index: 30;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow:
+    inset 0 0 40px rgba(0, 0, 0, 0.45),
+    0 20px 45px rgba(0, 0, 0, 0.6);
+  transition: opacity 0.45s ease, transform 0.45s ease;
+}
+
+.cover-spine {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 34px;
+  background: linear-gradient(90deg, #2a170c, #4e301d, #2a170c);
+  border-radius: 10px 0 0 10px;
+  box-shadow: 4px 0 12px rgba(0, 0, 0, 0.4);
+}
+
+.cover-border {
+  width: calc(100% - 86px);
+  height: calc(100% - 76px);
+  margin-left: 26px;
+  border: 2px solid rgba(201, 162, 75, 0.38);
+  border-radius: 6px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #e2cfa8;
+  text-align: center;
+  padding: 0 18px;
+}
+
+.cover-border h1 {
+  font-size: 38px;
+  font-weight: normal;
+  margin: 0 0 8px;
+  letter-spacing: 1.5px;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.6);
+}
+
+.cover-sub {
+  font-style: italic;
+  font-size: 18px;
+  color: #c9a24b;
+  letter-spacing: 1px;
+}
+
+.cover-hint {
+  margin-top: 36px;
+  font-size: 13px;
+  color: rgba(226, 207, 168, 0.65);
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+/* Open vs Closed State */
+.notebook:not(.is-closed) .cover {
+  opacity: 0;
+  pointer-events: none;
+  transform: translateX(-24px) scale(0.98);
+}
+
+.notebook.is-closed .tabs,
+.notebook.is-closed .ribbon {
+  opacity: 0;
+  pointer-events: none;
+}
