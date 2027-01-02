@@ -1,16 +1,16 @@
 const spreads = [
   {
-    left: { // 1st page
-      num: "i",
-      date: "October 14, 1894",
-      loc: "Portsmouth",
-      title: "Field Journal No. IV",
-      body: "Recovered from the oak chest in the upper study.\nAll entries transcribed in iron-gall ink and preserved strictly as found.\n\nNo annotations or alterations permitted.",
-      quote: "“To walk slowly is to notice the handwriting of the earth.”",
-      stain: "bottom: 35px; right: 20px;"
-    },
+  left: {
+    num: "i",
+    date: "October 14, 1894",
+    loc: "Portsmouth",
+    title: "Field Journal No. IV",
+    body: `Recovered from the oak chest in the upper study. All entries transcribed in <span class="translation-hover" data-translation="An acidic ink made from iron salts and oak galls, used for centuries.">iron-gall ink</span> and preserved strictly as found. No annotations or alterations permitted.`,
+    quote: `“To walk slowly is to notice the <span class="translation-hover" data-translation="Figurative: the subtle signs and textures left by nature.">handwriting of the earth</span>.”`,
+    stain: "bottom: 35px; right: 20px;"
+  },
     right: {
-      num: "1",
+      num: "2",
       date: "October 18, 1894",
       loc: "South Ridge",
       title: "Departure Notes",
@@ -27,7 +27,7 @@ const spreads = [
   },
   {
     left: {
-      num: "2",
+      num: "3",
       date: "November 2, 1894",
       loc: "Cedar Hollow",
       title: "Specimen: Silver Fern",
@@ -39,7 +39,7 @@ const spreads = [
       </svg>`
     },
     right: {
-      num: "3",
+      num: "4",
       date: "November 5, 1894",
       loc: "Cedar Hollow",
       title: "Botanical Observations",
@@ -50,7 +50,7 @@ const spreads = [
   },
   {
     left: {
-      num: "4",
+      num: "5",
       date: "November 19, 1894",
       loc: "High Meadow",
       title: "Night Sky Chart",
@@ -67,7 +67,7 @@ const spreads = [
       </svg>`
     },
     right: {
-      num: "5",
+      num: "6",
       date: "November 20, 1894",
       loc: "High Meadow",
       title: "Moonlight Readings",
@@ -77,7 +77,7 @@ const spreads = [
   },
   {
     left: {
-      num: "6",
+      num: "7",
       date: "December 1, 1894",
       loc: "Old Stone Bridge",
       title: "River Crossing",
@@ -90,7 +90,7 @@ const spreads = [
       </svg>`
     },
     right: {
-      num: "7",
+      num: "8",
       date: "December 4, 1894",
       loc: "Portsmouth",
       title: "End of Entry",
