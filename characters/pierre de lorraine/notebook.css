@@ -314,6 +314,7 @@ body {
 .cover {
   position: absolute;
   inset: 0;
+  height: 100%;
   background: linear-gradient(135deg, #5c3a24 0%, #442817 60%, #331d10 100%);
   border-radius: 10px 14px 14px 10px;
   z-index: 30;
@@ -351,6 +352,7 @@ body {
   color: #e2cfa8;
   text-align: center;
   padding: 0 18px;
+  overflow: hidden;
 }
 
 .cover-border h1 {
@@ -459,7 +461,12 @@ body {
   }
 
   .notebook.is-closed {
-    height: 500px;
+    height: 520px;
+    min-height: 520px;
+  }
+
+  .notebook.is-closed .spread {
+    display: none;
   }
 
   /* Move side tabs into a horizontal bar above the pages */
@@ -518,13 +525,11 @@ body {
     line-height: 27px;
   }
 
-  /* Keep the coffee stain from poking out on narrow screens */
   .coffee-stain {
     width: 85px;
     height: 85px;
   }
 
-  /* Make cover title fit cleanly */
   .cover-border {
     width: calc(100% - 64px);
     height: calc(100% - 60px);
@@ -532,6 +537,10 @@ body {
   }
 
   .cover-border h1 {
-    font-size: 32px;
+    font-size: 30px;
+  }
+
+  .translation-hover:hover::after {
+    max-width: 180px;
   }
 }
