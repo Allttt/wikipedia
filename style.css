@@ -1,0 +1,395 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: #f8f9fa;
+    color: #202122;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+}
+
+/* HEADER */
+
+.topbar {
+    background: #ffffff;
+    border-bottom: 1px solid #a7d7f9;
+    min-height: 75px;
+    padding: 12px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.wiki-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.wiki-logo {
+    width: 43px;
+    height: 43px;
+    border: 2px solid #72777d;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Georgia, serif;
+    font-size: 25px;
+    color: #54595d;
+}
+
+.wiki-brand h1 {
+    font-family: Georgia, serif;
+    font-size: 19px;
+    font-weight: normal;
+    letter-spacing: 1px;
+}
+
+.wiki-brand p {
+    font-family: Georgia, serif;
+    font-size: 11px;
+    color: #72777d;
+}
+
+.top-links {
+    display: flex;
+    gap: 25px;
+}
+
+.top-links a {
+    color: #0645ad;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.top-links a:hover {
+    text-decoration: underline;
+}
+
+/* MAIN CONTENT */
+
+.container {
+    max-width: 1100px;
+    width: 88%;
+    margin: 45px auto;
+}
+
+/* WELCOME SECTION */
+
+.welcome {
+    background: #ffffff;
+    border: 1px solid #c8ccd1;
+    border-left: 5px solid #36c;
+    padding: 35px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.eyebrow {
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #72777d;
+    margin-bottom: 8px;
+}
+
+.welcome h2 {
+    font-family: Georgia, serif;
+    font-size: 34px;
+    font-weight: normal;
+    margin-bottom: 10px;
+}
+
+.welcome-text > p:last-child {
+    color: #54595d;
+    max-width: 550px;
+    font-size: 14px;
+}
+
+.welcome-symbol {
+    width: 100px;
+    height: 100px;
+    border: 1px solid #c8ccd1;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #72777d;
+    font-family: Georgia, serif;
+    font-size: 65px;
+    opacity: 0.65;
+}
+
+/* INTRODUCTION */
+
+.introduction {
+    background: #ffffff;
+    border: 1px solid #c8ccd1;
+    padding: 25px 30px;
+    margin-bottom: 35px;
+}
+
+.introduction h2 {
+    font-family: Georgia, serif;
+    font-size: 21px;
+    font-weight: normal;
+    border-bottom: 1px solid #a2a9b1;
+    padding-bottom: 8px;
+    margin-bottom: 12px;
+}
+
+.introduction p {
+    font-size: 14px;
+    color: #54595d;
+}
+
+/* CHARACTER DIRECTORY */
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.section-heading h2 {
+    font-family: Georgia, serif;
+    font-size: 25px;
+    font-weight: normal;
+}
+
+.section-heading p {
+    font-size: 13px;
+    color: #72777d;
+}
+
+.entry-count {
+    font-size: 11px;
+    color: #54595d;
+    border: 1px solid #c8ccd1;
+    padding: 5px 12px;
+}
+
+/* SEARCH BAR */
+
+.search-container {
+    position: relative;
+    margin-bottom: 25px;
+}
+
+.search-container input {
+    width: 100%;
+    padding: 13px 45px 13px 15px;
+    border: 1px solid #a2a9b1;
+    background: #ffffff;
+    font-size: 14px;
+    outline: none;
+}
+
+.search-container input:focus {
+    border: 1px solid #36c;
+    box-shadow: 0 0 0 1px #36c;
+}
+
+.search-icon {
+    position: absolute;
+    right: 15px;
+    top: 7px;
+    font-size: 24px;
+    color: #72777d;
+}
+
+/* CHARACTER CARDS */
+
+.character-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.character-card {
+    background: #ffffff;
+    border: 1px solid #c8ccd1;
+    padding: 20px;
+    min-height: 210px;
+    text-decoration: none;
+    color: inherit;
+    position: relative;
+    transition: 0.2s ease;
+}
+
+.character-card:hover {
+    border-color: #36c;
+    background: #f8faff;
+    transform: translateY(-3px);
+    box-shadow: 0 3px 10px rgba(0,0,0,0.06);
+}
+
+.character-number {
+    position: absolute;
+    top: 12px;
+    right: 15px;
+    font-family: Georgia, serif;
+    font-size: 13px;
+    color: #a2a9b1;
+}
+
+.character-avatar {
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Georgia, serif;
+    font-size: 30px;
+    margin-bottom: 15px;
+    border: 1px solid #a2a9b1;
+}
+
+.avatar-one {
+    background: #e8e0d5;
+    color: #665341;
+}
+
+.avatar-two {
+    background: #e1e6eb;
+    color: #48576a;
+}
+
+.avatar-three {
+    background: #e8e3ed;
+    color: #64516f;
+}
+
+.character-info h3 {
+    font-family: Georgia, serif;
+    font-size: 17px;
+    font-weight: normal;
+    color: #0645ad;
+    margin-bottom: 3px;
+}
+
+.character-info p {
+    font-size: 12px;
+    color: #72777d;
+    margin-bottom: 15px;
+}
+
+.view-profile {
+    font-size: 12px;
+    color: #36c;
+}
+
+.no-results {
+    display: none;
+    background: white;
+    border: 1px solid #c8ccd1;
+    padding: 20px;
+    text-align: center;
+    color: #72777d;
+    margin-top: 15px;
+}
+
+/* ARCHIVE NOTICE */
+
+.archive-note {
+    margin-top: 40px;
+    padding: 20px;
+    background: #f1f4f8;
+    border: 1px solid #c8ccd1;
+    display: flex;
+    gap: 15px;
+}
+
+.note-icon {
+    font-size: 24px;
+    color: #36c;
+}
+
+.archive-note h3 {
+    font-family: Georgia, serif;
+    font-size: 16px;
+    font-weight: normal;
+    margin-bottom: 5px;
+}
+
+.archive-note p {
+    font-size: 12px;
+    color: #54595d;
+}
+
+/* FOOTER */
+
+footer {
+    border-top: 1px solid #c8ccd1;
+    background: #ffffff;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    font-size: 11px;
+    color: #72777d;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 700px) {
+
+    .topbar {
+        padding: 12px 5%;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .top-links {
+        width: 100%;
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+
+    .container {
+        width: 92%;
+        margin: 25px auto;
+    }
+
+    .welcome {
+        padding: 22px;
+    }
+
+    .welcome h2 {
+        font-size: 26px;
+    }
+
+    .welcome-symbol {
+        width: 65px;
+        height: 65px;
+        font-size: 40px;
+        flex-shrink: 0;
+    }
+
+    .character-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .character-card {
+        min-height: 150px;
+    }
+
+    .section-heading {
+        align-items: flex-start;
+        gap: 10px;
+        flex-direction: column;
+    }
+
+    footer {
+        gap: 10px;
+        flex-direction: column;
+    }
+}

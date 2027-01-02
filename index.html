@@ -1,27 +1,170 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Character Profiles</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Character Archives - Wikipedia</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <pre>
-        not sure as to what design im gonna go for here ngl
-    </pre>
-<a href="characters/perceval de lorraine/perceval.html">
-    <p>
-        01 Perceval de Lorraine
-    </p>
-</a>
-<a href="characters/pierre de lorraine/pierre.html">
-    <p>
-        02 Pierre de Lorraine
-    </p>
-</a>
-<a href="characters/arthur wheatly/arthur.html">
-    <p>
-        03 Arthur Wheatly
-    </p>
-</a>
+
+<header class="topbar">
+    <div class="wiki-brand">
+        <div class="wiki-logo">W</div>
+        <div>
+            <h1>WIKIPEDIA</h1>
+            <p>The Character Encyclopedia</p>
+        </div>
+    </div>
+
+    <div class="top-links">
+        <a href="index.html">Main Page</a>
+        <a href="#characters">Characters</a>
+        <a href="#about">About</a>
+    </div>
+</header>
+
+<main class="container">
+
+    <section class="welcome">
+        <div class="welcome-text">
+            <p class="eyebrow">WELCOME TO THE ARCHIVE</p>
+            <h2>Character Directory</h2>
+            <p>
+                An organized collection of character profiles,
+                biographies, personal information, and other
+                interesting details.
+            </p>
+        </div>
+
+        <div class="welcome-symbol">
+            <span>W</span>
+        </div>
+    </section>
+
+    <section class="introduction" id="about">
+        <h2>About this archive</h2>
+        <p>
+            This directory serves as a collection of character
+            information. Browse the available entries below to
+            explore their individual profiles and learn more
+            about each character.
+        </p>
+    </section>
+
+    <section class="directory" id="characters">
+
+        <div class="section-heading">
+            <div>
+                <h2>Character Index</h2>
+                <p>Browse the available character entries.</p>
+            </div>
+
+            <span class="entry-count" id="entryCount">
+                03 ENTRIES
+            </span>
+        </div>
+
+        <div class="search-container">
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search character names..."
+                autocomplete="off"
+            >
+            <span class="search-icon">⌕</span>
+        </div>
+
+        <div class="character-grid" id="characterGrid">
+
+            <a href="characters/perceval de lorraine/perceval.html"
+               class="character-card"
+               data-name="perceval de lorraine">
+
+                <div class="character-number">01</div>
+
+                <div class="character-avatar avatar-one">
+                    P
+                </div>
+
+                <div class="character-info">
+                    <h3>Perceval de Lorraine</h3>
+                    <p>Character Profile</p>
+                    <span class="view-profile">
+                        View biography →
+                    </span>
+                </div>
+
+            </a>
+
+            <a href="characters/pierre de lorraine/pierre.html"
+               class="character-card"
+               data-name="pierre de lorraine">
+
+                <div class="character-number">02</div>
+
+                <div class="character-avatar avatar-two">
+                    P
+                </div>
+
+                <div class="character-info">
+                    <h3>Pierre de Lorraine</h3>
+                    <p>Character Profile</p>
+                    <span class="view-profile">
+                        View biography →
+                    </span>
+                </div>
+
+            </a>
+
+            <a href="characters/arthur wheatly/arthur.html"
+               class="character-card"
+               data-name="arthur wheatly">
+
+                <div class="character-number">03</div>
+
+                <div class="character-avatar avatar-three">
+                    A
+                </div>
+
+                <div class="character-info">
+                    <h3>Arthur Wheatly</h3>
+                    <p>Character Profile</p>
+                    <span class="view-profile">
+                        View biography →
+                    </span>
+                </div>
+
+            </a>
+
+        </div>
+
+        <p id="noResults" class="no-results">
+            No characters found.
+        </p>
+
+    </section>
+
+    <section class="archive-note">
+        <div class="note-icon">ℹ</div>
+        <div>
+            <h3>Archive Notice</h3>
+            <p>
+                This is a personal character archive.
+                Information is organized into individual
+                character entries for easier navigation.
+            </p>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <p>Character Encyclopedia</p>
+    <p>Personal Archive · 2027</p>
+</footer>
+
+<script src="script.js"></script>
 </body>
+</html>
