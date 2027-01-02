@@ -36,6 +36,36 @@ h2 {
   margin-bottom: 0.5em;
 }
 
+h3 {
+  font-family: "Linux Libertine", "Georgia", "Times", serif;
+  font-size: 1.2em;
+  font-weight: normal;
+  margin-top: 1em;
+  margin-bottom: 0.5em;
+}
+
+h4 {
+  font-family: "Linux Libertine", "Georgia", "Times", serif;
+  font-size: 1em;
+  font-weight: normal;
+  margin-top: 0.8em;
+  margin-bottom: 0.5em;
+}
+
+h5 {
+  font-family: "Linux Libertine", "Georgia", "Times", serif;
+  font-size: 0.9em;
+  font-weight: normal;
+  margin-top: 0.6em;
+  margin-bottom: 0.5em;
+}
+h6 {
+  font-family: "Linux Libertine", "Georgia", "Times", serif;
+  font-size: 0.8em;
+  font-weight: normal;
+  margin-top: 0.4em;
+  margin-bottom: 0.5em;
+}
 /* Links */
 a {
   color: #3366cc;
@@ -196,5 +226,17 @@ a:hover {
   /* Article headings */
   h2 {
     font-size: 1.35em;
+  }
+  h3 {
+    font-size: 1.1em;
+  }
+  h4 {
+    font-size: 1em;
+  }
+  h5 {
+    font-size: 0.9em;
+  }
+  h6 {
+    font-size: 0.8em;
   }
 }
