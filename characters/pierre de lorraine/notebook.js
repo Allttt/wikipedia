@@ -2,7 +2,7 @@ const spreads = [
   {
   left: { //during the american revolution?
     num: "I",
-    date: "September 29, 1891",
+    date: "September 29, 1781",
     loc: "Portsmouth",
     title: "Field Journal No. IV",
     body: `<p><span class="translation-hover" data-translation="My last journal was carried away by a storm while traveling here, so I am writing from another.">Mon journal a été emporté par une tempête, je vous écris donc depuis un autre.</span></p>
