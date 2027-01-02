@@ -1,14 +1,15 @@
 const spreads = [
   {
-  left: { //during the american revolution?
+  left: {
     num: "I",
     date: "September 29, 1781",
-    loc: "Portsmouth",
+    loc: "Yorktown",
     title: "Field Journal No. IV",
     body: `<p><span class="translation-hover" data-translation="My last journal was carried away by a storm while traveling here, so I am writing from another.">Mon journal a été emporté par une tempête, je vous écris donc depuis un autre.</span></p>
-    <p><span class="translation-hover" data-translation="The British are surrounded from land and sea. It looks like we will be seiging them. If I had known this from the start, I would have rather drowned in the sea.">Les Britanniques sont encerclés par terre et par mer. On dirait bien qu'on va les assiéger. Si j'avais su ça dès le début, j'aurais préféré me noyer en mer.</span></p>`,
-    stain: "bottom: 35px; right: 20px;"
+    <p><span class="translation-hover" data-translation="The British are surrounded from land and sea. It looks like we will be seiging them. If I had known this from the start, I would have rather drowned in the sea.">Les Britanniques sont encerclés par terre et par mer. On dirait bien qu'on va les assiéger. Si j'avais su ça dès le début, j'aurais préféré me noyer en mer.</span></p>
+    <p><span class="translation-hover" data-translation="Yorktown. A very strange name. A very fitting one, I suppose, since the English love to call the Americans 'Yankee'. Yankeetown.">Yorktown. Un nom bien étrange. Un nom qui lui va comme un gant, je suppose, puisque les Anglais adorent appeler les Américains 'Yankees'. Yankeetown.</span></p>`
   },
+
     right: {
       num: "II",
       date: "October 18, 1894",
